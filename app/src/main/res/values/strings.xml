@@ -15,5 +15,6 @@
     <string name="error_apellido">Introduzca apellido</string>
     <string name="error_edad">Introduzca edad</string>
     <string name="error_menor">Debe ser mayor de edad</string>
+    <string name="error_no_participar">No puedes participar al ser menor de edad</string>
     <string name="error_concurso_no_especificado">Introduzca nombre concurso</string>
 </resources>
